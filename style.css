@@ -1,0 +1,49 @@
+/* Main background */
+body {
+    background-color: #f5f7fb;
+}
+
+/* Main title */
+h1 {
+    color: #1f4e79;
+    font-family: "Segoe UI", sans-serif;
+    font-weight: 700;
+}
+
+/* Sidebar styling */
+section[data-testid="stSidebar"] {
+    background-color: #1f2a44;
+}
+
+/* Sidebar text */
+section[data-testid="stSidebar"] * {
+    color: white;
+}
+
+/* Buttons */
+.stButton > button {
+    background-color: #1f4e79;
+    color: white;
+    border-radius: 8px;
+    padding: 8px 16px;
+    border: none;
+}
+
+.stButton > button:hover {
+    background-color: #163a5c;
+    color: #ffffff;
+}
+
+/* Dataframe styling */
+div[data-testid="stDataFrame"] {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Metric cards */
+[data-testid="stMetric"] {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
